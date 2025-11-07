@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cửa hàng trà cây MyPon</title>
+  <!-- Liên kết tới file CSS riêng -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Cửa hàng trái cây MyPon</h1>
+    <div>
+      <button id="viewCartBtn">🛒 Giỏ hàng</button>
+      <button id="logoutBtn">Đăng xuất</button>
+    </div>
+  </header>
+
+  <!-- Form thêm sản phẩm (admin) -->
+  <div id="adminForm">
+    <h3>🧑‍💼 Thêm sản phẩm mới</h3>
+    <input type="text" id="productName" placeholder="Tên sản phẩm" required />
+    <input type="number" id="productPrice" placeholder="Giá sản phẩm" required />
+    <input type="text" id="productImage" placeholder="URL hình ảnh sản phẩm (tùy chọn)" />
+    <button id="addProductBtn">Thêm sản phẩm</button>
+  </div>
+
+  <!-- Danh sách sản phẩm -->
+  <main id="productList"></main>
+   <!-- Đăng kí nhận thông tin  -->
+     <section id="newsletter">
+  <h2>Đăng ký nhận thông tin từ chúng tôi</h2>
+  <form id="newsletterForm">
+    <input type="email" id="newsletterEmail" placeholder="Nhập email của bạn" required>
+    <button type="submit">Đăng ký</button>
+  </form>
+  <p id="newsletterMsg"></p>
+</section>
+
+<!-- Liên hệ với chúng tôi  -->
+<section id="contact">
+  <h2>Liên hệ với chúng tôi</h2>
+  <form id="contactForm">
+    <input type="text" id="contactName" placeholder="Họ và tên" required>
+    <input type="email" id="contactEmail" placeholder="Email" required>
+    <textarea id="contactMessage" rows="5" placeholder="Nội dung" required></textarea>
+    <button type="submit">Gửi</button>
+  </form>
+  <p id="contactMsg"></p>
+</section>
+
+
+  <!-- Giỏ hàng -->
+  <div id="cartList"></div>
+<!-- Sidebar giỏ hàng -->
+<div id="cartSidebar" class="cart-sidebar">
+  <div class="cart-header">
+  </div>
+  <div id="cartContent">
+    <!-- Nội dung giỏ hàng sẽ được load vào đây -->
+  </div>
+</div>
+
+  <!-- Kết nối JavaScript -->
+  <script type="module" src="shop.js"></script>
+</body>
+</html>
